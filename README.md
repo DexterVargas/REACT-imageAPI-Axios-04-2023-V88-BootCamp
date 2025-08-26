@@ -1,0 +1,2 @@
+### React App with Image API and Axios
+This repository contains a React application that fetches and displays images from an external API. It demonstrates the use of the Axios library for making HTTP requests, which is a common pattern in modern React development for handling API calls.
